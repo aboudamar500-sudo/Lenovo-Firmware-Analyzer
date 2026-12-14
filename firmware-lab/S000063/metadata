@@ -1,0 +1,8 @@
+ota-required-cache=19599360
+ota-type=BLOCK
+post-build=Lenovo/LenovoTB-7104I/TB7104I:8.1.0/O11019/TB-7104I_S000063_200730_ROW:user/release-keys
+post-build-incremental=TB-7104I_S000063_200730_ROW
+post-timestamp=1596121807
+pre-build=Lenovo/LenovoTB-7104I/TB7104I:8.1.0/O11019/TB-7104I_S000062_200603_ROW:user/release-keys
+pre-build-incremental=TB-7104I_S000062_200603_ROW
+pre-device=TB7104I
